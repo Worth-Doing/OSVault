@@ -51,6 +51,38 @@
 
 ---
 
+## Screenshots
+
+<p align="center">
+  <img src="Assets/screenshots/04-vault-main.png" width="800" alt="Main Vault — Three-column layout with credential detail">
+</p>
+
+<p align="center"><em>Main Vault — Sidebar filters, credential list with category icons, and full detail panel</em></p>
+
+<details>
+<summary><strong>View all screenshots</strong></summary>
+
+<br>
+
+| Welcome | Create Master Password |
+|---------|----------------------|
+| ![Welcome](Assets/screenshots/01-welcome.png) | ![Create Password](Assets/screenshots/02-create-password.png) |
+| *First-launch onboarding with security feature badges* | *Master password creation with live strength meter* |
+
+| Lock Screen | Password Generator |
+|-------------|-------------------|
+| ![Locked](Assets/screenshots/03-locked.png) | ![Generator](Assets/screenshots/05-generator.png) |
+| *Secure unlock with hint support and shake animation* | *Cryptographic password generator with configurable options* |
+
+| Settings |
+|----------|
+| ![Settings](Assets/screenshots/06-settings.png) |
+| *Security settings — auto-lock, clipboard, master password* |
+
+</details>
+
+---
+
 ## Overview
 
 OSVault is a **product-grade, native macOS password vault** that encrypts all your credentials locally on your Mac. No cloud. No subscriptions. No telemetry. Just AES-256-GCM encryption with PBKDF2 key derivation — the same cryptographic standards used by industry-leading security products.
