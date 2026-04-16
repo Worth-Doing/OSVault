@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024">
+  <defs>
+    <!-- Background gradient -->
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#1E3A5F;stop-opacity:1"/>
+      <stop offset="100%" style="stop-color:#0D1B2A;stop-opacity:1"/>
+    </linearGradient>
+    <!-- Shield gradient -->
+    <linearGradient id="shieldGrad" x1="50%" y1="0%" x2="50%" y2="100%">
+      <stop offset="0%" style="stop-color:#4DA8FF;stop-opacity:1"/>
+      <stop offset="100%" style="stop-color:#2563EB;stop-opacity:1"/>
+    </linearGradient>
+    <!-- Inner shield gradient -->
+    <linearGradient id="innerGrad" x1="50%" y1="0%" x2="50%" y2="100%">
+      <stop offset="0%" style="stop-color:#1E3A5F;stop-opacity:1"/>
+      <stop offset="100%" style="stop-color:#0F2440;stop-opacity:1"/>
+    </linearGradient>
+    <!-- Lock gradient -->
+    <linearGradient id="lockGrad" x1="50%" y1="0%" x2="50%" y2="100%">
+      <stop offset="0%" style="stop-color:#60B8FF;stop-opacity:1"/>
+      <stop offset="100%" style="stop-color:#3B8FE0;stop-opacity:1"/>
+    </linearGradient>
+    <!-- Glow -->
+    <radialGradient id="glow" cx="50%" cy="40%" r="50%">
+      <stop offset="0%" style="stop-color:#4DA8FF;stop-opacity:0.3"/>
+      <stop offset="100%" style="stop-color:#4DA8FF;stop-opacity:0"/>
+    </radialGradient>
+    <!-- Shadow filter -->
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="130%">
+      <feDropShadow dx="0" dy="8" stdDeviation="20" flood-color="#000000" flood-opacity="0.4"/>
+    </filter>
+    <filter id="lockShadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="4" stdDeviation="8" flood-color="#000000" flood-opacity="0.3"/>
+    </filter>
+    <!-- Keyhole glow -->
+    <radialGradient id="keyholeGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" style="stop-color:#80CFFF;stop-opacity:1"/>
+      <stop offset="100%" style="stop-color:#4DA8FF;stop-opacity:1"/>
+    </radialGradient>
+  </defs>
+
+  <!-- Rounded square background -->
+  <rect x="32" y="32" width="960" height="960" rx="220" ry="220" fill="url(#bgGrad)"/>
+
+  <!-- Subtle glow behind shield -->
+  <ellipse cx="512" cy="460" rx="300" ry="320" fill="url(#glow)"/>
+
+  <!-- Shield outer shape -->
+  <path d="M512 168
+           C512 168 310 230 220 260
+           C220 260 210 540 260 650
+           C310 780 440 860 512 890
+           C584 860 714 780 764 650
+           C814 540 804 260 804 260
+           C714 230 512 168 512 168Z"
+        fill="url(#shieldGrad)" filter="url(#shadow)"/>
+
+  <!-- Shield inner (dark inset) -->
+  <path d="M512 218
+           C512 218 338 270 262 296
+           C262 296 254 536 296 630
+           C338 742 450 812 512 838
+           C574 812 686 742 728 630
+           C770 536 762 296 762 296
+           C686 270 512 218 512 218Z"
+        fill="url(#innerGrad)"/>
+
+  <!-- Lock body -->
+  <rect x="432" y="490" width="160" height="130" rx="20" ry="20"
+        fill="url(#lockGrad)" filter="url(#lockShadow)"/>
+
+  <!-- Lock shackle -->
+  <path d="M460 490 L460 430
+           C460 385 475 360 512 360
+           C549 360 564 385 564 430
+           L564 490"
+        fill="none" stroke="url(#lockGrad)" stroke-width="30" stroke-linecap="round"/>
+
+  <!-- Keyhole -->
+  <circle cx="512" cy="540" r="18" fill="url(#keyholeGlow)"/>
+  <path d="M504 548 L500 590 L524 590 L520 548Z" fill="url(#keyholeGlow)"/>
+
+  <!-- Subtle highlight on top of shield -->
+  <path d="M512 218
+           C512 218 338 270 262 296
+           C262 296 260 380 270 440
+           C400 410 512 340 512 340
+           C512 340 620 410 760 440
+           C766 380 762 296 762 296
+           C686 270 512 218 512 218Z"
+        fill="white" opacity="0.06"/>
+</svg>
